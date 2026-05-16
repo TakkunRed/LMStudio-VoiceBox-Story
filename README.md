@@ -208,7 +208,7 @@ python lm_voicevox.py
 ## フォルダ構成
 
 ```
-LMStudio-VoceBox/
+LMStudio-Voicevox/
 ├── lm_voicevox.py       # メインスクリプト
 ├── config.yaml          # 接続設定・デフォルトキャラクター
 ├── characters/
