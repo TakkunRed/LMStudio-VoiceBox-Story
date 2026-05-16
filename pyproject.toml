@@ -1,7 +1,7 @@
 [project]
-name = "lmstudio-vocebox"
+name = "lmstudio-voicebox-story"
 version = "0.1.0"
-description = "Add your description here"
+description = "lmstudio-voicebox-story"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [

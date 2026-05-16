@@ -1,5 +1,5 @@
 def main():
-    print("Hello from lmstudio-vocebox!")
+    print("Hello from lmstudio-vociebox-story!")
 
 
 if __name__ == "__main__":
