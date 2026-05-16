@@ -32,8 +32,8 @@ LLMのストリーミング出力を文節単位で分割し、合成・再生�
 ### 1. リポジトリのクローン
 
 ```bash
-git clone <repository-url>
-cd LMStudio-VoceBox
+git clone https://github.com/TakkunRed/LMStudio-VoiceBox-Story.git
+cd LMStudio-VoiceBox-Story
 ```
 
 ### 2. 依存ライブラリのインストール
