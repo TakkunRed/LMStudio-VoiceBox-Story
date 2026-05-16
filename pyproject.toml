@@ -1,0 +1,11 @@
+[project]
+name = "lmstudio-vocebox"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pyaudio>=0.2.14",
+    "requests>=2.34.2",
+    "pyyaml>=6.0",
+]

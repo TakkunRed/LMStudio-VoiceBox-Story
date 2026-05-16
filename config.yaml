@@ -1,0 +1,14 @@
+# LM Studio × VOICEVOX 接続設定
+
+lm_studio:
+  url: "http://localhost:1234/v1/chat/completions"
+  model: "local-model"  # LM Studioで読み込んでいるモデル名
+  temperature: 0.7
+  max_tokens: 512
+
+voicevox:
+  url: "http://localhost:50021"
+
+# 起動時のデフォルトキャラクター（characters/フォルダのファイル名、拡張子なし）
+# 例: "zundamon" / "metan" / "tsumugi"
+default_character: "zundamon"
