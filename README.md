@@ -33,7 +33,7 @@ LLMのストリーミング出力を文節単位で分割し、合成・再生�
 
 ```bash
 git clone https://github.com/TakkunRed/LMStudio-Voicevox-Story.git
-cd LMStudio-VoiceBox-Story
+cd LMStudio-Voicevox-Story
 ```
 
 ### 2. 依存ライブラリのインストール
